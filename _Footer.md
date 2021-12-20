@@ -1,0 +1,1 @@
+(Requires yhirose/cpp-httplib to work, just copy from his git repo the httplib.h file and paste in your project/folder)
